@@ -1,8 +1,8 @@
-# 知期 1.1.5
+# 知期 1.1.6
 
-[下载 Android 安装包](https://raw.githubusercontent.com/a718983610-sys/zhiqi-releases/v1.1.5/Zhiqi-1.1.5.apk) · [校验文件](https://raw.githubusercontent.com/a718983610-sys/zhiqi-releases/v1.1.5/Zhiqi-1.1.5.apk.sha256)
+[下载 Android 安装包](https://raw.githubusercontent.com/a718983610-sys/zhiqi-releases/v1.1.6/Zhiqi-1.1.6.apk) · [校验文件](https://raw.githubusercontent.com/a718983610-sys/zhiqi-releases/v1.1.6/Zhiqi-1.1.6.apk.sha256)
 
-日期分成年、月、日，年份输满自动跳到月份，7 月直接输入 7。改善斜拍、淡印和多页单据识别，实收数量优先，商品和规格不确定时可在原行核对。支持按选中范围批填日期。请先在设置中做本地备份，直接覆盖安装，勿卸载。
+拍照核对支持勾选后批量选用，保留每行数量和日期。桶装香醋和外卖装分别搜索、核对规格。日期按年、月、日输入，多批登记可接着填下一批。更新检查增加备用地址和明确提示。请先做本地完整备份，再直接覆盖安装，勿卸载。
 
 适用于 Android 8.0 及以上。旧版用户请先将本地完整备份复制到手机以外的位置，再打开下载的 APK，按系统提示覆盖安装。请勿卸载原应用。
 
@@ -10,10 +10,10 @@
 
 此处只发布版本信息与安装包。个人和门店本地功能无需注册。授权服务已接通，使用总库时输入对应密钥即可。
 
-版本代码 9 · 文件大小 79,828,403 字节
+版本代码 10 · 文件大小 79,850,207 字节
 
 APK SHA-256
 
 ```text
-2027f42c5be6b93e6abc2fa861fe80d6ba2b4ac3800bb32cdfaa9c31c6e30445
+7d8fb07ed61c03c00e49f80d2a62d2f33faf79bd3987435533b43f7702a6cf92
 ```
