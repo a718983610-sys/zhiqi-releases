@@ -1,8 +1,8 @@
-# 知期 1.1.8
+# 知期 1.1.9
 
-[下载 Android 安装包](https://raw.githubusercontent.com/a718983610-sys/zhiqi-releases/v1.1.8/Zhiqi-1.1.8.apk) · [校验文件](https://raw.githubusercontent.com/a718983610-sys/zhiqi-releases/v1.1.8/Zhiqi-1.1.8.apk.sha256)
+[下载 Android 安装包](https://raw.githubusercontent.com/a718983610-sys/zhiqi-releases/v1.1.9/Zhiqi-1.1.9.apk) · [校验文件](https://raw.githubusercontent.com/a718983610-sys/zhiqi-releases/v1.1.9/Zhiqi-1.1.9.apk.sha256)
 
-改进拍照核对与商品选择：商品名中的日期、编号、备注等字不再被误删；明确名称列的数字不作日期或期限。选商品直接进入选择列表，同名不同品牌清晰显示。批量选用排除已跳过或已改动的行。保留本机资料及原签名，请先备份，直接覆盖安装，勿卸载。
+完善草稿异常写入保护：写入失败保留当前内容，旧任务报错不干扰较新的修改。保留商品、分类、记录、提醒和原签名。请先备份，覆盖安装，勿卸载。
 
 适用于 Android 8.0 及以上。旧版用户请先将本地完整备份复制到手机以外的位置，再打开下载的 APK，按系统提示覆盖安装。请勿卸载原应用。
 
@@ -10,10 +10,10 @@
 
 此处只发布版本信息与安装包。个人和门店本地功能无需注册。授权服务已接通，使用总库时输入对应密钥即可。
 
-版本代码 12 · 文件大小 79,858,491 字节
+版本代码 13 · 文件大小 79,858,443 字节
 
 APK SHA-256
 
 ```text
-14884b3268a84c349320ed03aeb05d69ac27edc72bdd72743adc0ab6499e1471
+e55b6a6c022838631db639ad440c08d1fbe847d5c7632a92bf3f75ae371169e8
 ```
